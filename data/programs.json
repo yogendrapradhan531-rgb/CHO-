@@ -1,0 +1,266 @@
+{
+  "B.C.A. Data Science": {
+    "programOutcomes": [
+      {
+        "po": "PO1",
+        "description": "Application of Domain Knowledge: Apply domain knowledge such as mathematics, science and software engineering fundamentals into the Computer Application related professions."
+      },
+      {
+        "po": "PO2",
+        "description": "Problem Solving & Analysis: Identify , Formulate, Analyse and Solve Complex Scenarios related to Computer Applications."
+      },
+      {
+        "po": "PO3",
+        "description": "Design/development of Activities: Conceive, Design and Develop various activities of Computer Applications."
+      },
+      {
+        "po": "PO4",
+        "description": "Conduct Investigations of Events: Carry out Investigation of an event and draw logical conclusions based on critical thinking and analytical reasoning."
+      },
+      {
+        "po": "PO5",
+        "description": "Modern Tool usage: Effectively apply relevant ICT Tools and digital tools to carry out Computer Application Attributes."
+      },
+      {
+        "po": "PO6",
+        "description": "Research: Identify suitable Research Methods and report the findings."
+      },
+      {
+        "po": "PO7",
+        "description": "Apply the knowledge of the values and beliefs of multicultural society and a global perspective in the profession."
+      },
+      {
+        "po": "PO8",
+        "description": "Identify ethical issues and embrace ethical values in conduct of Profession."
+      },
+      {
+        "po": "PO9",
+        "description": "Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings."
+      },
+      {
+        "po": "PO10",
+        "description": "Express thoughts and ideas effectively in writing and oral communication."
+      },
+      {
+        "po": "PO11",
+        "description": "Ability to work independently, identify appropriate resources required for a project, and manage a project through to completion."
+      },
+      {
+        "po": "PO12",
+        "description": "Recognize the need for and have the preparation and ability to engage in independent and life-long learning in the broadest context of societal and technological change."
+      }
+    ],
+    "programSpecificOutcomes": [
+      {
+        "pso": "PSO1",
+        "description": "Capable of demonstrating comprehensive knowledge using statistical and machine learning techniques to analyze data and derive meaningful insights and patterns."
+      },
+      {
+        "pso": "PSO2",
+        "description": "Identify, formulate, and apply the knowledge of Machine Learning algorithms, Deep Learning algorithms, and Big Data technologies and tools for processing and analyzing large datasets."
+      },
+      {
+        "pso": "PSO3",
+        "description": "Students should be able to apply data science techniques and translate data insights into actionable recommendations in specific domains, such as finance, healthcare, marketing, etc."
+      }
+    ]
+  },
+  "Bachelor of Computer Applications": {
+    "programOutcomes": [
+      {
+        "po": "PO1",
+        "description": "Application of Domain Knowledge: Apply the domain knowledge such as mathematics, science and software engineering fundamentals into the Computer Application related professions."
+      },
+      {
+        "po": "PO2",
+        "description": "Problem Solving & Analysis: Identify, Formulate, Analyse and Solve Complex Scenarios related to Computer Applications."
+      },
+      {
+        "po": "PO3",
+        "description": "Design/development of Activities: Conceive, Design and Develop various activities of Computer Applications."
+      },
+      {
+        "po": "PO4",
+        "description": "Conduct Investigations of Events: Carry out Investigation of an event and draw logical conclusions based on critical thinking and analytical reasoning."
+      },
+      {
+        "po": "PO5",
+        "description": "Modern Tool usage: Effectively apply relevant ICT Tools and digital tools to carry out Computer Application Attributes."
+      },
+      {
+        "po": "PO6",
+        "description": "Research: Identify suitable Research Methods and report the findings."
+      },
+      {
+        "po": "PO7",
+        "description": "Profession and Society: Apply the knowledge of the values and beliefs of multicultural society and a global perspective in the profession."
+      },
+      {
+        "po": "PO8",
+        "description": "Ethics: Identify ethical issues and embrace ethical values in conduct of Profession."
+      },
+      {
+        "po": "PO9",
+        "description": "Individual and Team Work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings."
+      },
+      {
+        "po": "PO10",
+        "description": "Communication: Express thoughts and ideas effectively in writing and oral communication."
+      },
+      {
+        "po": "PO11",
+        "description": "Project Management and Finance: Ability to work independently, identify appropriate resources required for a project, and manage a project through to completion."
+      },
+      {
+        "po": "PO12",
+        "description": "Life-long Learning: Recognize the need for and have the preparation and ability to engage in independent and life-long learning in the broadest context of societal and technological change."
+      }
+    ],
+    "programSpecificOutcomes": [
+      {
+        "pso": "PSO1",
+        "description": "Capable of demonstrating comprehensive knowledge and understanding of Computer Applications, Data Science and AI/ML techniques."
+      },
+      {
+        "pso": "PSO2",
+        "description": "Identify, formulate and apply appropriate techniques in the areas related to Software development, big data, Network, Cloud computing technologies and related domains of varying complexities in real-time applications."
+      },
+      {
+        "pso": "PSO3",
+        "description": "Conceive, Design and Develop Various Computer Applications and be able to apply data science and AI/ML techniques in specific domains such as healthcare, finance, agriculture, marketing, etc."
+      }
+    ]
+  },
+  "B.C.A. Artificial Intelligence and Machine Learning": {
+    "programOutcomes": [
+      {
+        "po": "PO1",
+        "description": "Application of Domain Knowledge: Apply the domain knowledge such as mathematics, science and software engineering fundamentals into the Computer Application related professions."
+      },
+      {
+        "po": "PO2",
+        "description": "Problem Solving & Analysis: Identify, Formulate, Analyse and Solve Complex Scenarios related to Computer Applications."
+      },
+      {
+        "po": "PO3",
+        "description": "Design/development of Activities: Conceive, Design and Develop various activities of Computer Applications."
+      },
+      {
+        "po": "PO4",
+        "description": "Conduct Investigations of Events: Carry out Investigation of an event and draw logical conclusions based on critical thinking and analytical reasoning."
+      },
+      {
+        "po": "PO5",
+        "description": "Modern Tool usage: Effectively apply relevant ICT Tools and digital tools to carry out Computer Application Attributes."
+      },
+      {
+        "po": "PO6",
+        "description": "Research: Identify suitable Research Methods and report the findings."
+      },
+      {
+        "po": "PO7",
+        "description": "Profession and Society: Apply the knowledge of the values and beliefs of multicultural society and a global perspective in the profession."
+      },
+      {
+        "po": "PO8",
+        "description": "Ethics: Identify ethical issues and embrace ethical values in conduct of Profession."
+      },
+      {
+        "po": "PO9",
+        "description": "Individual and Team Work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings."
+      },
+      {
+        "po": "PO10",
+        "description": "Communication: Express thoughts and ideas effectively in writing and oral communication."
+      },
+      {
+        "po": "PO11",
+        "description": "Project Management and Finance: Ability to work independently, identify appropriate resources required for a project, and manage a project through to completion."
+      },
+      {
+        "po": "PO12",
+        "description": "Life-long Learning: Recognize the need for and have the preparation and ability to engage in independent and life-long learning in the broadest context of societal and technological change."
+      }
+    ],
+    "programSpecificOutcomes": [
+      {
+        "pso": "PSO1",
+        "description": "Capable of demonstrating comprehensive knowledge and understanding of Computer Applications, Data Science and AI/ML techniques."
+      },
+      {
+        "pso": "PSO2",
+        "description": "Identify, formulate and apply appropriate techniques in the areas related to Software development, big data, Network, Cloud computing technologies and related domains of varying complexities in real-time applications."
+      },
+      {
+        "pso": "PSO3",
+        "description": "Conceive, Design and Develop Various Computer Applications and be able to apply data science and AI/ML techniques in specific domains such as healthcare, finance, agriculture, marketing, etc."
+      }
+    ]
+  },
+  "Master of Computer Applications": {
+    "programOutcomes": [
+      {
+        "po": "PO1",
+        "description": "Computational Knowledge: Apply knowledge of computing fundamentals, computing specialization, mathematics, and domain knowledge appropriate for the computing specialization to the abstraction and conceptualization of computing models from defined problems and requirements."
+      },
+      {
+        "po": "PO2",
+        "description": "Problem Analysis: Identify, formulate, research literature, and solve complex computing problems reaching substantiated conclusions using fundamental principles of mathematics, computing sciences, and relevant domain disciplines."
+      },
+      {
+        "po": "PO3",
+        "description": "Design /Development of Solutions: Design and evaluate solutions for complex computing problems, and design and evaluate systems, components, or processes that meet specified needs with appropriate consideration for public health and safety, cultural, societal, and environmental considerations."
+      },
+      {
+        "po": "PO4",
+        "description": "Conduct investigations of complex Computing problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions."
+      },
+      {
+        "po": "PO5",
+        "description": "Modern Tool Usage: Create, select, adapt and apply appropriate techniques, resources, and modern computing tools to complex computing activities, with an understanding of the limitations."
+      },
+      {
+        "po": "PO6",
+        "description": "Professional Ethics: Understand and commit to professional ethics and cyber regulations, responsibilities, and norms of professional computing practices."
+      },
+      {
+        "po": "PO7",
+        "description": "Life-long Learning: Recognize the need, and have the ability, to engage in independent learning for continual development as a computing professional."
+      },
+      {
+        "po": "PO8",
+        "description": "Project management and finance: Demonstrate knowledge and understanding of the computing and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments."
+      },
+      {
+        "po": "PO9",
+        "description": "Communication Efficacy: Communicate effectively with the computing community, and with society at large, about complex computing activities by being able to comprehend and write effective reports, design documentation, make effective presentations, and give and understand clear instructions."
+      },
+      {
+        "po": "PO10",
+        "description": "Societal and Environmental Concern: Understand and assess societal, environmental, health, safety, legal, and cultural issues within local and global contexts, and the consequential responsibilities relevant to professional computing practices."
+      },
+      {
+        "po": "PO11",
+        "description": "Individual and Team Work: Function effectively as an individual and as a member or leader in diverse teams and in multidisciplinary environments."
+      },
+      {
+        "po": "PO12",
+        "description": "Innovation and Entrepreneurship: Identify a timely opportunity and use innovation to pursue that opportunity to create value and wealth for the betterment of the individual and society at large."
+      }
+    ],
+    "programSpecificOutcomes": [
+      {
+        "pso": "PSO1",
+        "description": "Design, develop, test and maintain desktop, web, mobile and cross-platform software applications using modern tools, technologies, skills and computing models."
+      },
+      {
+        "pso": "PSO2",
+        "description": "Solve real-world computing problems of various industries by empathizing and applying the principles of Software Engineering, Mathematics and other associated disciplines to meet stockholder’s business objectives."
+      },
+      {
+        "pso": "PSO3",
+        "description": "Conduct research, explore emerging technologies, and contribute to the field of computer applications through innovative solutions, research papers and projects."
+      }
+    ]
+  }
+}
